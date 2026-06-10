@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocasiones Especiales | Flore Amore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="estilos_maquetacion.css">
+    <link rel="icon" type="image/jpg" href="img/Logo.jpg">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/LOGO2.jpg" alt="Flore Amore">
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fi fi-rr-home"></i> Inicio</a></li>
+                    <li><a href="nosotros.html"><i class="fi fi-rr-info"></i> Nosotros</a></li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fi fi-rr-flower"></i> Productos ▾</a>
+                        <ul class="dropdown-content">
+                            <li><a href="arreglos.html">Arreglos Florales</a></li>
+                            <li><a href="bouquets.html">Bouquets & Ramos</a></li>
+                            <li><a href="plantas.html">Plantas y Suculentas</a></li>
+                            <li><a href="ocasiones.html">Para Ocasiones Especiales</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="promociones.html"><i class="fi fi-rr-tags"></i> Promociones</a></li>
+                    
+                    <li><a href="https://api.whatsapp.com/send/?phone=529331058531&text=Hola%20Flore%20Amore%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20sus%20ocasioness."><i class="fi fi-rr-phone-call"></i> Contacto</a></li>
+                    <li><a href="login.html" class="btn-login"><i class="fi fi-rr-user"></i> Login</a></li>
+                    <li><a href="#" id="cart-icon" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 60px 0 100px;">
+        
+        <div style="text-align:center; margin-bottom:60px; padding: 55px 30px; background: linear-gradient(135deg, #9C1F5E, #E91E63); color: white; border-radius: 24px; box-shadow: 0 15px 35px rgba(233, 30, 99, 0.25);">
+            <h1 style="font-size: 3.4rem; margin-bottom: 20px;">Ocasiones Especiales</h1>
+            <p style="font-size: 1.4rem; max-width: 800px; margin: 0 auto; line-height: 1.6;">
+                Combina flores, postres, peluches y detalles mágicos.<br>
+                <strong>El regalo perfecto para celebrar lo inolvidable.</strong>
+            </p>
+        </div>
+
+        <div class="contenedor-tres">
+            <div class="cuadro cuadro-pequeno">
+                <div class="imagen-placeholder"><img src="img/ocasiones1.jpg" alt="paquete Cumpleaños"></div>
+                <h3>Paquere Mágico Cumpleaños</h3>
+                <p>Flores + peluche </p>
+                <p style="font-size:1.15rem; margin:10px 0 0;"><strong>$890</strong></p>
+                <button class="add-to-cart" data-name="Caja Mágica Cumpleaños" data-price="890">Agregar al carrito</button>
+            </div>
+
+            <div class="cuadro cuadro-pequeno">
+                <div class="imagen-placeholder"><img src="img/ocasiones2.webp" alt="Aniversario Romántico"></div>
+                <h3>Romance Eterno</h3>
+                <p>Bouquet + botella de vino + bombones</p>
+                <p style="font-size:1.15rem; margin:10px 0 0;"><strong>$1,250</strong></p>
+                <button class="add-to-cart" data-name="Romance Eterno" data-price="1250">Agregar al carrito</button>
+            </div>
+
+            <div class="cuadro cuadro-pequeno">
+                <div class="imagen-placeholder"><img src="img/ocasión3.webp" alt="Baby Shower"></div>
+                <h3>Sueño de Bebé</h3>
+                <p>Arreglo pastel + peluche + globos</p>
+                <p style="font-size:1.15rem; margin:10px 0 0;"><strong>$750</strong></p>
+                <button class="add-to-cart" data-name="Sueño de Bebé" data-price="750">Agregar al carrito</button>
+            </div>
+
+            <div class="cuadro cuadro-pequeno">
+                <div class="imagen-placeholder"><img src="img/ocasiones4.jpg" alt="Decoración para fiestas"></div>
+                <h3>Decoración floral para fiestas</h3>
+                <p>Flores elegates para fiestas</p>
+                <p style="font-size:1.15rem; margin:10px 0 0;"><strong>$450</strong></p>
+                <button class="add-to-cart" data-name="Decoración Floral para Pastel" data-price="450">Agregar al carrito</button>
+            </div>
+
+            <div class="cuadro cuadro-pequeno">
+                <div class="imagen-placeholder"><img src="img/ocasiones5.jpg" alt="Peluche Gigante"></div>
+                <h3>Peluche Gigante + Flores</h3>
+                <p>Osito grande + ramo de rosas</p>
+                <p style="font-size:1.15rem; margin:10px 0 0;"><strong>$1500</strong></p>
+                <button class="add-to-cart" data-name="Peluche Gigante + Flores" data-price="980">Agregar al carrito</button>
+            </div>
+
+            <div class="cuadro cuadro-pequeno">
+                <div class="imagen-placeholder"><img src="img/ocasión6.png" alt="Postres Premium"></div>
+                <h3>Charola de Postres Especial</h3>
+                <p>6 postres finos + arreglo floral pequeño</p>
+                <p style="font-size:1.15rem; margin:10px 0 0;"><strong>$680</strong></p>
+                <button class="add-to-cart" data-name="Charola de Postres Especial" data-price="680">Agregar al carrito</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p>📍 Boulevard Manuel A, Blvd. Manuel Antonio Romero Zurita 100, Quintin Arauz, 86608 Paraíso, Tab.</p>
+                    <p>📞 +52 933 105 8531</p>
+                    <p>✉️ Floreamore@gmail.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ubicación</h4>
+                    <p>Paraíso, Tabasco</p>
+                    <div class="mapa">
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d717.3518953441185!2d-93.22208562719224!3d18.383468916272705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2smx!4v1781091008767!5m2!1ses!2smx" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Redes Sociales</h4>
+                    <div class="redes-sociales">
+                        <a href="https://www.instagram.com/floreamore_paraisotb"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Flore Amore. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <h2>Tu Carrito <span id="modal-cart-count">0</span></h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">Total: <strong id="cart-total">$0</strong></div>
+            <button class="btn-comprar" onclick="checkout()">Pedir por WhatsApp</button>
+            <button onclick="closeCart()">Cerrar</button>
+        </div>
+    </div>
+
+    <a href="https://wa.me/529331058531?text=Hola%20Flore%20Amore%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido." 
+       class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        let cart = JSON.parse(localStorage.getItem('floreAmoreCart')) || [];
+
+        function updateCartCount() {
+            const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+            const countEl = document.getElementById('cart-count');
+            if (countEl) countEl.textContent = count;
+        }
+
+        function addToCart(name, price) {
+            const existing = cart.find(item => item.name === name);
+            if (existing) {
+                existing.quantity += 1;
+            } else {
+                cart.push({ name, price: parseFloat(price), quantity: 1 });
+            }
+            localStorage.setItem('floreAmoreCart', JSON.stringify(cart));
+            updateCartCount();
+            alert(`${name} agregado al carrito 🎉`);
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cart-items');
+            container.innerHTML = '';
+            let total = 0;
+
+            cart.forEach((item, index) => {
+                total += item.price * item.quantity;
+                container.innerHTML += `
+                    <div class="cart-item">
+                        <span>${item.name}</span>
+                        <span>$${item.price} × ${item.quantity}</span>
+                        <button onclick="changeQuantity(${index}, -1)">-</button>
+                        <button onclick="changeQuantity(${index}, 1)">+</button>
+                        <button onclick="removeFromCart(${index})">Eliminar</button>
+                    </div>
+                `;
+            });
+
+            document.getElementById('cart-total').textContent = `$${total}`;
+            document.getElementById('modal-cart-count').textContent = cart.length;
+        }
+
+        function changeQuantity(index, change) {
+            cart[index].quantity += change;
+            if (cart[index].quantity < 1) cart.splice(index, 1);
+            localStorage.setItem('floreAmoreCart', JSON.stringify(cart));
+            renderCart();
+            updateCartCount();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            localStorage.setItem('floreAmoreCart', JSON.stringify(cart));
+            renderCart();
+            updateCartCount();
+        }
+
+        function openCart() {
+            renderCart();
+            document.getElementById('cart-modal').style.display = 'flex';
+        }
+
+        function closeCart() {
+            document.getElementById('cart-modal').style.display = 'none';
+        }
+
+        function checkout() {
+            if (cart.length === 0) return alert("El carrito está vacío");
+            const message = "Hola Flore Amore 🎉\n\nQuiero comprar para una ocasión especial:\n\n" + 
+                           cart.map(item => `• ${item.name} × ${item.quantity} = $${item.price * item.quantity}`).join("\n") +
+                           `\n\nTotal: $${cart.reduce((sum, item) => sum + item.price * item.quantity, 0)}\n\nPor favor confirma disponibilidad.`;
+            
+            window.open(`https://wa.me/529331058531?text=${encodeURIComponent(message)}`, '_blank');
+            cart = [];
+            localStorage.setItem('floreAmoreCart', JSON.stringify(cart));
+            closeCart();
+            updateCartCount();
+        }
+
+        document.querySelectorAll('.add-to-cart').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const name = btn.getAttribute('data-name');
+                const price = btn.getAttribute('data-price');
+                addToCart(name, price);
+            });
+        });
+
+        document.getElementById('cart-icon').addEventListener('click', (e) => {
+            e.preventDefault();
+            openCart();
+        });
+
+        updateCartCount();
+    </script>
+</body>
+</html>
